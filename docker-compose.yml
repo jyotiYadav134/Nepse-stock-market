@@ -1,0 +1,13 @@
+services:
+  nepse-insight:
+    build: .
+    ports:
+      - "8080:8080"
+    env_file:
+      - .env
+    volumes:
+      - nepse_data:/app/data
+    restart: unless-stopped
+
+volumes:
+  nepse_data:

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="NEPSE market analysis and stock price prediction system">
+  <title>NEPSE Insight</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <main id="auth-view" class="auth-shell">
+    <section class="auth-brand">
+      <div class="brand-mark">NI</div>
+      <p class="eyebrow">NEPAL STOCK EXCHANGE</p>
+      <h1>See the signal<br>behind the market.</h1>
+      <p class="lead">Historical intelligence, market regimes, and company-wise ARIMA and LSTM forecasts in one secure workspace.</p>
+      <div class="auth-proof">
+        <span><b>346</b> LSTM models</span><span><b>338</b> ARIMA models</span><span><b>3</b> market regimes</span>
+      </div>
+    </section>
+    <section class="auth-panel">
+      <div class="auth-card">
+        <div class="mobile-brand"><span class="brand-mark small">NI</span> NEPSE Insight</div>
+        <p class="eyebrow">WELCOME BACK</p>
+        <h2 id="auth-title">Sign in to your account</h2>
+        <p class="muted" id="auth-subtitle">Access company analysis and saved forecasts.</p>
+        <form id="auth-form" novalidate>
+          <label id="name-field" class="hidden">Full name<input id="name" autocomplete="name" placeholder="Your full name"></label>
+          <label>Email address<input id="email" type="email" autocomplete="email" placeholder="you@example.com" required></label>
+          <label>Password<input id="password" type="password" autocomplete="current-password" placeholder="Minimum 8 characters" required></label>
+          <button class="primary full" type="submit"><span id="auth-submit-text">Sign in</span><span aria-hidden="true">→</span></button>
+        </form>
+        <p class="auth-switch"><span id="auth-switch-copy">New to NEPSE Insight?</span> <button id="auth-switch" class="link-button">Create an account</button></p>
+        
+      </div>
+    </section>
+  </main>
+
+  <div id="app-view" class="app-shell hidden">
+    <aside class="sidebar">
+      <div class="logo-row"><span class="brand-mark small">NI</span><div><strong>NEPSE Insight</strong><small>Market intelligence</small></div></div>
+      <nav id="nav">
+        <button data-page="dashboard" class="active"><span>⌂</span> Overview</button>
+        <button data-page="analysis"><span>⌁</span> Market analysis</button>
+        <button data-page="predict"><span>↗</span> Price prediction</button>
+        <button data-page="history"><span>◷</span> Prediction history</button>
+        <button data-page="admin" id="admin-nav"><span>◇</span> Administration</button>
+      </nav>
+      <div class="disclaimer-mini"><b>Educational use only</b><span>Forecasts are not investment advice.</span></div>
+      <button id="logout" class="profile-button"><span class="avatar" id="avatar">U</span><span><b id="profile-name">User</b><small id="profile-role">Investor</small></span><span>↪</span></button>
+    </aside>
+    <div class="main-column">
+      <header class="topbar">
+        <button id="menu-button" class="menu-button" aria-label="Toggle navigation">☰</button>
+        <div><p class="eyebrow" id="page-kicker">MARKET OVERVIEW</p><h1 id="page-title">Good morning</h1></div>
+        <div class="market-pill"><span></span><div><small>NEPSE MODELS</small><b id="coverage-label">Loading…</b></div></div>
+      </header>
+      <main id="content" class="content" tabindex="-1"></main>
+    </div>
+  </div>
+  <script src="/app.js" type="module"></script>
+</body>
+</html>

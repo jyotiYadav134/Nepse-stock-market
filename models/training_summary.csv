@@ -1,0 +1,3 @@
+symbol,epochs_run,rmse_real,mape_pct,direction_acc,hc_direction_acc,hc_coverage_pct,n_train,n_test
+NMB,16,31.3832,11.64,0.4324,0.4324,100.0,1805,340
+NABIL,69,117.752,15.98,0.589,0.589,100.0,2041,382
